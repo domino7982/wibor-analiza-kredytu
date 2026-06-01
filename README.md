@@ -1,5 +1,3 @@
-# wibor-analiza-kredytu
-
 # WIBOR 3M — Mortgage Credit Simulation & Analysis (2016–2026)
 
 ## Project Overview
@@ -55,11 +53,11 @@ A WIBOR increase from 0.5% to 7.5% results in:
 - Total repayment exceeds twice the borrowed capital
 
 ## Project Structure
-wibor-analiza-kredytu/
-├── README.md
-├── wibor_dane.csv          # Monthly WIBOR 3M data
-└── wibor_analiza.ipynb     # Full analysis notebook
+
+wibor-analiza-kredytu/ ├── README.md ├── wibor_dane.csv # Monthly WIBOR 3M data └── wibor_analiza.ipynb # Full analysis notebook
+
 
 ## Author
 **Dominik Cyrankowski**  
-[LinkedIn](https://www.linkedin.com/in/) | [GitHub](https://github.com/domino7982)
+[LinkedIn](https://www.linkedin.com/in/dominik-cyrankowski-a47403302/) | [GitHub](https://github.com/domino7982)
+
