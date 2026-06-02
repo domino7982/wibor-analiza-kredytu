@@ -59,5 +59,5 @@ wibor-analiza-kredytu/ ├── README.md ├── wibor_dane.csv # Monthly WI
 
 ## Author
 **Dominik Cyrankowski**  
-[LinkedIn](https://www.linkedin.com/in/dominik-cyrankowski-a47403302/) | [GitHub](https://github.com/domino7982)
+[LinkedIn](https://www.linkedin.com/in/dominik-cyrankowski-a47403302/) | [GitHub](https://github.com/dcyrankowski)
 
