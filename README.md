@@ -6,6 +6,12 @@ and simulates how the same mortgage loan played out differently depending
 on when it was taken out. The analysis combines SQL, Python, and statistical 
 methods to draw real economic conclusions.
 
+## Assumptions & Limitations
+The model assumes monthly WIBOR updates, while in practice Polish banks 
+update variable rates every 3 months. This simplification does not affect 
+the overall conclusions but may slightly overstate rate volatility 
+in transition periods.
+
 ## Business Question
 *"How much did the timing of taking a mortgage really matter 
 in Poland between 2016 and 2026?"*
