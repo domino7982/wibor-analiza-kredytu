@@ -60,7 +60,13 @@ A WIBOR increase from 0.5% to 7.5% results in:
 
 ## Project Structure
 
-wibor-analiza-kredytu/ ├── README.md ├── wibor_dane.csv # Monthly WIBOR 3M data └── wibor_analiza.ipynb # Full analysis notebook
+wibor-analiza-kredytu/
+├── README.md
+├── wibor_dane.csv          # Monthly WIBOR 3M data
+├── wibor_analiza.ipynb     # Full analysis notebook
+└── wibor_queries.sql       # PostgreSQL queries
+
+
 
 
 ## Author
